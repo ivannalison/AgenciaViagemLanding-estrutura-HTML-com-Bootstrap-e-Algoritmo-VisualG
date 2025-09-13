@@ -1,0 +1,92 @@
+/* Estilos gerais */
+body {
+    background-image: url('imagem/aircraft_wing_sky_clouds_114883_3840x2160 02.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 40px;
+    margin-right: 40px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho e Título */
+h1 {
+    color: rgb(255, 153, 0);
+    font-size: 400%;
+    text-align: justify;
+}
+
+h2, h4, h5 {
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+/* Menu de Navegação */
+#menu {
+    background-color: blue;
+    padding: 19px;
+}
+
+#menu ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-around;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Página de Destinos */
+.destinations-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.imagem-container {
+    margin: 15px;
+    text-align: center;
+}
+
+.imagem-container img {
+    width: 300px;
+    height: auto;
+}
+
+/* Página de Contatos */
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.contact-item {
+    text-align: center;
+    margin: 15px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    font-size: small;
+    margin-top: 20px;
+}
+
+.payment-methods {
+    text-align: center;
+}
+
+.payment-methods img {
+    width: 200px;
+    height: 50px;
+    background-size: cover;
+}
